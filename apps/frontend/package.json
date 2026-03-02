@@ -1,0 +1,13 @@
+{
+  "name": "app-frontend",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.js"
+  },
+  "dependencies": {
+    "@repo/types": "workspace:*",
+    "@repo/constants": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "@repo/messages": "workspace:*"
+  }
+}

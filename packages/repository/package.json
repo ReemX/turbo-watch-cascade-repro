@@ -1,0 +1,11 @@
+{
+  "name": "@repo/repository",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@repo/types": "workspace:*",
+    "@repo/constants": "workspace:*"
+  }
+}

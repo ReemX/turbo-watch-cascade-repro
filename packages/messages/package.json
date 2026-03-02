@@ -1,0 +1,13 @@
+{
+  "name": "@repo/messages",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@repo/types": "workspace:*",
+    "@repo/auth": "workspace:*",
+    "@repo/repository": "workspace:*",
+    "@repo/utils": "workspace:*"
+  }
+}
